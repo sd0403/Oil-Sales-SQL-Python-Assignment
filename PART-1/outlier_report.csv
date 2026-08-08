@@ -1,0 +1,4 @@
+Column,IQR Outliers,Z-Score Outliers,Agreement
+value_sales,147,42,Disagree
+volume_sales,94,36,Disagree
+average_price,0,0,Agree
